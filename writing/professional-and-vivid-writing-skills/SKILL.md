@@ -3,7 +3,7 @@ name: professional and vivid writing skills
 description: >-
   写或改公众号、博客、行业解读、科普、教程、评测或观点稿时使用。成稿要像一个对主题有一定了解的人在分享：材料扎实、判断清楚、比喻能帮人懂，专业但不干巴。公众号排版默认按指定范本，并按内容补说明性图示。不用于公文、合同、技术文档、代码、翻译，也不用于刻意模仿某一个人的口头禅或个人口吻。
 ---
-# professional and vivid writing skills
+# professional and vivid writing skills (A)
 
 专业，是把事情讲准、讲清，让读者用得上。生动，是让人愿意读完，并且真的看懂。两者都靠材料、判断和解释，不靠表演腔，也不靠模仿某一个具体的人。
 
